@@ -1,0 +1,11 @@
+# Merge these parts into YOUR pubspec.yaml (keep the rest of your file).
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2        # state management (run: flutter pub add provider)
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
